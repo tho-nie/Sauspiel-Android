@@ -1,0 +1,8 @@
+# Generated Android packages
+/dist/
+*.apk
+
+# Local signing keys
+*.jks
+*.keystore
+*.p12

@@ -7,8 +7,10 @@ Its only Android permission is `INTERNET`.
 
 ## Install
 
-Copy `dist/Sauspiel.apk` to a device running Android 8.0 or newer. Open it in
-Files, allow installation from that source if prompted, and tap Install. You can
+[**Download Sauspiel.apk for Android 8.0 or newer**](https://github.com/thomas-niederreiner/Sauspiel-Android/releases/latest/download/Sauspiel.apk)
+
+Open the downloaded APK in Files, allow installation from that source if prompted,
+and tap **Install** or **Update**. You can
 disable that permission afterward. Keep Android System WebView up to date.
 
 Version 1.2 updates the previous wrapper in place. In landscape, the page uses
